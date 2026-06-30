@@ -1,0 +1,508 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ==========================
+   BODY
+========================== */
+
+body{
+
+    background:#f3f6fb;
+
+    color:#1f2937;
+
+    padding:30px;
+
+    line-height:1.6;
+
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+.container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+/* ==========================
+   COLLEGE HEADER
+========================== */
+
+.college-header{
+
+    background:linear-gradient(
+        135deg,
+        #1e3a8a,
+        #2563eb
+    );
+
+    color:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:30px;
+
+    margin-bottom:30px;
+
+    box-shadow:
+    0 10px 30px rgba(
+        0,
+        0,
+        0,
+        0.15
+    );
+
+}
+
+/* ==========================
+   LOGO
+========================== */
+
+.logo-section{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.college-logo{
+
+    width:120px;
+
+    height:120px;
+
+    object-fit:cover;
+
+    background:white;
+
+    border-radius:50%;
+
+    padding:6px;
+
+    box-shadow:
+    0 5px 15px rgba(
+        0,
+        0,
+        0,
+        0.2
+    );
+
+}
+
+/* ==========================
+   COLLEGE INFO
+========================== */
+
+.college-info{
+
+    flex:1;
+
+}
+
+.college-info h1{
+
+    font-size:32px;
+
+    margin-bottom:10px;
+
+}
+
+.college-info p{
+
+    margin-bottom:6px;
+
+    opacity:0.95;
+
+}
+
+.college-info h2{
+
+    margin-top:15px;
+
+    color:#dbeafe;
+
+    font-size:24px;
+
+}
+
+/* ==========================
+   FORM CARD
+========================== */
+
+.form-section{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    margin-bottom:25px;
+
+    box-shadow:
+    0 5px 20px rgba(
+        0,
+        0,
+        0,
+        0.08
+    );
+
+    transition:0.3s;
+
+}
+
+.form-section:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* ==========================
+   SECTION TITLE
+========================== */
+
+.form-section h3{
+
+    color:#1e3a8a;
+
+    margin-bottom:20px;
+
+    padding-bottom:10px;
+
+    border-bottom:
+    2px solid #e5e7eb;
+
+}
+
+/* ==========================
+   FORM GRID
+========================== */
+
+.form-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap:20px;
+
+}
+
+/* ==========================
+   INPUT GROUP
+========================== */
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+/* ==========================
+   LABELS
+========================== */
+
+.input-group label{
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:#374151;
+
+}
+
+/* ==========================
+   INPUTS
+========================== */
+
+input,
+select,
+textarea{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    transition:0.3s;
+
+    background:white;
+
+}
+
+/* ==========================
+   INPUT FOCUS
+========================== */
+
+input:focus,
+select:focus,
+textarea:focus{
+
+    outline:none;
+
+    border-color:#2563eb;
+
+    box-shadow:
+    0 0 10px rgba(
+        37,
+        99,
+        235,
+        0.2
+    );
+
+}
+
+/* ==========================
+   TEXTAREA
+========================== */
+
+textarea{
+
+    resize:none;
+
+}
+
+/* ==========================
+   SKILLS BOX
+========================== */
+
+.skills-box{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+}
+
+/* ==========================
+   CHECKBOX LABEL
+========================== */
+
+.skills-box label{
+
+    background:#eff6ff;
+
+    padding:12px 16px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+.skills-box label:hover{
+
+    background:#dbeafe;
+
+}
+
+/* ==========================
+   BUTTON GROUP
+========================== */
+
+.button-group{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:30px;
+
+}
+
+/* ==========================
+   RESET BUTTON
+========================== */
+
+.reset-btn{
+
+    background:#6b7280;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 28px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+}
+
+/* ==========================
+   SUBMIT BUTTON
+========================== */
+
+.submit-btn{
+
+    background:#10b981;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 28px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+}
+
+.submit-btn:hover{
+
+    background:#059669;
+
+}
+
+.reset-btn:hover{
+
+    background:#4b5563;
+
+}
+
+/* ==========================
+   IMPORTANT NOTE
+========================== */
+
+.important-note{
+
+    background:#fef3c7;
+
+    border-left:6px solid #f59e0b;
+
+}
+
+.important-note ul{
+
+    padding-left:20px;
+
+}
+
+.important-note li{
+
+    margin-bottom:10px;
+
+}
+
+/* ==========================
+   THANK YOU BOX
+========================== */
+
+.thank-you-box{
+
+    text-align:center;
+
+    background:#ecfdf5;
+
+    border-left:6px solid #10b981;
+
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer-quote{
+
+    text-align:center;
+
+    margin-top:30px;
+
+    font-size:18px;
+
+    color:#1e3a8a;
+
+    font-weight:600;
+
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:768px){
+
+    .college-header{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .form-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .button-group{
+
+        flex-direction:column;
+
+    }
+
+}
+
+#errorMessage{
+
+    text-align:center;
+
+    margin:20px 0;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:red;
+
+}

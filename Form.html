@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Student Admission & Registration System
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================
+         COLLEGE HEADER
+    =========================== -->
+
+    <header class="college-header">
+
+        <div class="logo-section">
+
+            <img
+                src=""
+                alt="College Logo"
+                class="college-logo">
+
+        </div>
+
+        <div class="college-info">
+
+            <h1>
+                🎓 ABC College of Engineering & Technology
+            </h1>
+
+            <p>
+                Approved by AICTE | Affiliated to Anna University
+            </p>
+
+            <p>
+                📍 OMR Road, Chennai - 600001
+            </p>
+
+            <p>
+                📞 +91 9876543210
+                |
+                ✉ admission@abccollege.edu
+            </p>
+
+            <h2>
+                Student Admission & Registration Form
+            </h2>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==========================
+         MAIN CONTAINER
+    =========================== -->
+
+    <div class="container">
+
+        <form id="studentForm">
+            <!-- ==========================
+     ADMISSION DETAILS
+========================== -->
+
+<section class="form-section">
+
+    <h3>📋 Admission Details</h3>
+
+    <div class="form-grid">
+
+        <div class="input-group">
+
+            <label>
+                Application Number *
+            </label>
+
+            <input
+                type="text"
+                id="applicationNo">
+
+        </div>
+
+        <div class="input-group">
+
+            <label>
+                Admission Date *
+            </label>
+
+            <input
+                type="date"
+                id="admissionDate">
+
+        </div>
+
+        <div class="input-group">
+
+            <label>
+                Department *
+            </label>
+
+            <select id="department">
+
+                <option value="">
+                    Select Department
+                </option>
+
+                <option>CSE</option>
+                <option>IT</option>
+                <option>ECE</option>
+                <option>EEE</option>
+                <option>Mechanical</option>
+                <option>Civil</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+
+            <label>
+                Course *
+            </label>
+
+            <select id="course">
+
+                <option value="">
+                    Select Course
+                </option>
+
+                <option>B.E</option>
+                <option>B.Tech</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================
+     PERSONAL INFORMATION
+========================== -->
+
+<section class="form-section">
+
+    <h3>
+        👨‍🎓 Personal Information
+    </h3>
+
+    <div class="form-grid">
+
+        <div class="input-group">
+            <label>Full Name *</label>
+            <input type="text" id="fullName">
+        </div>
+
+        <div class="input-group">
+            <label>Register Number *</label>
+            <input type="text" id="regNo">
+        </div>
+
+        <div class="input-group">
+            <label>Date of Birth *</label>
+            <input type="date" id="dob">
+        </div>
+
+        <div class="input-group">
+            <label>Gender *</label>
+
+            <select id="gender">
+
+                <option value="">
+                    Select Gender
+                </option>
+
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+            <label>Blood Group *</label>
+
+            <select id="bloodGroup">
+
+                <option value="">
+                    Select Blood Group
+                </option>
+
+                <option>A+</option>
+                <option>B+</option>
+                <option>AB+</option>
+                <option>O+</option>
+                <option>A-</option>
+                <option>B-</option>
+                <option>AB-</option>
+                <option>O-</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+            <label>Aadhar Number *</label>
+            <input type="text" id="aadhar">
+        </div>
+
+        <div class="input-group">
+            <label>Nationality *</label>
+
+            <select id="nationality">
+
+                <option value="">
+                    Select Nationality
+                </option>
+
+                <option>Indian</option>
+                <option>NRI</option>
+                <option>Foreign National</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+            <label>Religion *</label>
+
+            <select id="religion">
+
+                <option value="">
+                    Select Religion
+                </option>
+
+                <option>Hindu</option>
+                <option>Muslim</option>
+                <option>Christian</option>
+                <option>Other</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+            <label>Community *</label>
+
+            <select id="community">
+
+                <option value="">
+                    Select Community
+                </option>
+
+                <option>OC</option>
+                <option>BC</option>
+                <option>MBC</option>
+                <option>SC</option>
+                <option>ST</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+            <label>Mother Tongue *</label>
+            <input type="text" id="motherTongue">
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================
+     CONTACT INFORMATION
+========================== -->
+
+<section class="form-section">
+
+    <h3>📞 Contact Information</h3>
+
+    <div class="form-grid">
+
+        <div class="input-group">
+
+            <label>
+                Mobile Number *
+            </label>
+
+            <input
+                type="text"
+                id="mobile">
+
+        </div>
+
+        <div class="input-group">
+
+            <label>
+                Email Address *
+            </label>
+
+            <input
+                type="email"
+                id="email">
+
+        </div>
+
+    </div>
+
+    <div class="input-group full-width">
+
+        <label>
+            Permanent Address *
+        </label>
+
+        <textarea
+            id="address"
+            rows="4">
+        </textarea>
+
+    </div>
+
+</section>
+<!-- ==========================
+     ACADEMIC INFORMATION
+========================== -->
+
+<section class="form-section">
+
+    <h3>🎓 Academic Information</h3>
+
+    <div class="form-grid">
+
+        <div class="input-group">
+            <label>Year *</label>
+
+            <select id="year">
+                <option value="">Select Year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Semester *</label>
+
+            <select id="semester">
+                <option value="">Select Semester</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6</option>
+                <option>7</option>
+                <option>8</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>10th School Name *</label>
+            <input type="text" id="school10">
+        </div>
+
+        <div class="input-group">
+            <label>10th Percentage *</label>
+            <input type="number" id="percentage10">
+        </div>
+
+        <div class="input-group">
+            <label>12th School Name *</label>
+            <input type="text" id="school12">
+        </div>
+
+        <div class="input-group">
+            <label>12th Percentage *</label>
+            <input type="number" id="percentage12">
+        </div>
+
+        <div class="input-group">
+            <label>CGPA</label>
+            <input type="number" step="0.01" id="cgpa">
+        </div>
+
+        <div class="input-group">
+            <label>Admission Mode *</label>
+
+            <select id="admissionMode">
+                <option value="">Select Mode</option>
+                <option>Counselling</option>
+                <option>Management Quota</option>
+                <option>Lateral Entry</option>
+            </select>
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================
+     PARENT INFORMATION
+========================== -->
+
+<section class="form-section">
+
+    <h3>👨‍👩‍👧 Parent Information</h3>
+
+    <div class="form-grid">
+
+        <div class="input-group">
+            <label>Father Name *</label>
+            <input type="text" id="fatherName">
+        </div>
+
+        <div class="input-group">
+            <label>Father Occupation *</label>
+            <input type="text" id="fatherOccupation">
+        </div>
+
+        <div class="input-group">
+            <label>Mother Name *</label>
+            <input type="text" id="motherName">
+        </div>
+
+        <div class="input-group">
+            <label>Mother Occupation *</label>
+            <input type="text" id="motherOccupation">
+        </div>
+
+        <div class="input-group">
+            <label>Parent Mobile *</label>
+            <input type="text" id="parentMobile">
+        </div>
+
+        <div class="input-group">
+            <label>Annual Family Income *</label>
+            <input type="number" id="familyIncome">
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================
+     EMERGENCY CONTACT
+========================== -->
+
+<section class="form-section">
+
+    <h3>🚨 Emergency Contact</h3>
+
+    <div class="form-grid">
+
+        <div class="input-group">
+
+            <label>
+                Emergency Contact Person *
+            </label>
+
+            <input
+                type="text"
+                id="emergencyName">
+
+        </div>
+
+        <div class="input-group">
+
+            <label>
+                Relationship *
+            </label>
+
+            <input
+                type="text"
+                id="relationship">
+
+        </div>
+
+        <div class="input-group">
+
+            <label>
+                Emergency Mobile Number *
+            </label>
+
+            <input
+                type="text"
+                id="emergencyMobile">
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================
+     HOSTEL & TRANSPORT
+========================== -->
+
+<section class="form-section">
+
+    <h3>🚌 Hostel & Transport</h3>
+
+    <div class="form-grid">
+
+        <div class="input-group">
+
+            <label>
+                Hostel Required *
+            </label>
+
+            <select id="hostel">
+
+                <option value="">
+                    Select Option
+                </option>
+
+                <option>Yes</option>
+                <option>No</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+
+            <label>
+                Transport Required *
+            </label>
+
+            <select id="transport">
+
+                <option value="">
+                    Select Option
+                </option>
+
+                <option>Yes</option>
+                <option>No</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================
+     LANGUAGES KNOWN
+========================== -->
+
+<section class="form-section">
+
+    <h3>🌐 Languages Known</h3>
+
+    <div class="skills-box">
+
+        <label>
+            <input type="checkbox" value="Tamil">
+            Tamil
+        </label>
+
+        <label>
+            <input type="checkbox" value="English">
+            English
+        </label>
+
+        <label>
+            <input type="checkbox" value="Hindi">
+            Hindi
+        </label>
+
+        <label>
+            <input type="checkbox" value="Telugu">
+            Telugu
+        </label>
+
+        <label>
+            <input type="checkbox" value="Malayalam">
+            Malayalam
+        </label>
+
+    </div>
+
+</section>
+<!-- ==========================
+     SKILLS & INTERESTS
+========================== -->
+
+<section class="form-section">
+
+    <h3>💻 Technical Skills</h3>
+
+    <div class="skills-box">
+
+        <label>
+            <input type="checkbox" value="HTML">
+            HTML
+        </label>
+
+        <label>
+            <input type="checkbox" value="CSS">
+            CSS
+        </label>
+
+        <label>
+            <input type="checkbox" value="JavaScript">
+            JavaScript
+        </label>
+
+        <label>
+            <input type="checkbox" value="React">
+            React
+        </label>
+
+        <label>
+            <input type="checkbox" value="Node JS">
+            Node JS
+        </label>
+
+        <label>
+            <input type="checkbox" value="UI/UX">
+            UI / UX Design
+        </label>
+
+    </div>
+
+</section>
+<!-- ==========================
+     SPORTS & ACHIEVEMENTS
+========================== -->
+
+<section class="form-section">
+
+    <h3>🏆 Sports & Achievements</h3>
+
+    <div class="form-grid">
+
+        <div class="input-group">
+
+            <label>
+                Sports Interested In
+            </label>
+
+            <input
+                type="text"
+                id="sports">
+
+        </div>
+
+        <div class="input-group">
+
+            <label>
+                Achievements
+            </label>
+
+            <input
+                type="text"
+                id="achievements">
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================
+     CAREER GOAL
+========================== -->
+
+<section class="form-section">
+
+    <h3>🎯 Career Goal</h3>
+
+    <div class="input-group">
+
+        <label>
+            Describe Your Career Goal
+        </label>
+
+        <textarea
+            id="careerGoal"
+            rows="5">
+        </textarea>
+
+    </div>
+
+</section>
+<!-- ==========================
+     DECLARATION
+========================== -->
+
+<section class="form-section">
+
+    <h3>✅ Declaration</h3>
+
+    <label>
+
+        <input
+            type="checkbox"
+            id="declaration">
+
+        I hereby declare that the information
+        provided above is true and correct to
+        the best of my knowledge.
+
+    </label>
+
+</section>
+<!-- ==========================
+     IMPORTANT INSTRUCTIONS
+========================== -->
+
+<section class="form-section important-note">
+
+    <h3>📌 Important Instructions</h3>
+
+    <ul>
+
+        <li>
+            Fill all mandatory fields carefully.
+        </li>
+
+        <li>
+            Provide valid contact information.
+        </li>
+
+        <li>
+            Original certificates must be
+            submitted during verification.
+        </li>
+
+        <li>
+            Any false information may result
+            in cancellation of admission.
+        </li>
+
+        <li>
+            Admission is subject to college
+            approval and document verification.
+        </li>
+
+    </ul>
+
+</section>
+<!-- ==========================
+     THANK YOU
+========================== -->
+
+<section class="form-section thank-you-box">
+
+    <h3>🙏 Thank You</h3>
+
+    <p>
+
+        Thank you for choosing
+        ABC College of Engineering
+        & Technology.
+
+    </p>
+
+    <br>
+
+    <p>
+
+        We wish you a successful
+        academic journey and a
+        bright future ahead.
+
+    </p>
+
+</section>
+<!-- ==========================
+     MESSAGE
+========================== -->
+
+<p id="errorMessage"></p>
+
+
+<!-- ==========================
+     BUTTONS
+========================== -->
+
+<div class="button-group">
+
+    <button
+        type="reset"
+        class="reset-btn">
+
+        🔄 Reset Form
+
+    </button>
+
+    <button
+    type="button"
+    onclick="showStudents()"
+    class="submit-btn">
+
+    📋 View Students
+
+</button>
+
+    <button
+        type="submit"
+        class="submit-btn">
+
+        ✅ Register Student
+
+    </button>
+
+</div>
+        </form>
+
+    </div>
+
+
+    <p class="footer-quote">
+
+        🎓 Empowering Students Through Knowledge,
+        Innovation and Excellence.
+
+    </p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
